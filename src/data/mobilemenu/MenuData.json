@@ -1,0 +1,60 @@
+[
+    {
+        "label": "Ana Sayfa",
+        "path": "/"
+    },
+    {
+        "label": "Tül Perde",
+        "path": "/products?cat=tul-perde",
+        "submenu": [
+            { "sublabel": "Düz Tül", "subpath": "/products?cat=tul-perde" },
+            { "sublabel": "Kısa Tül", "subpath": "/products?cat=tul-perde" },
+            { "sublabel": "Keten Tül", "subpath": "/products?cat=tul-perde" },
+            { "sublabel": "S Pile Tül", "subpath": "/products?cat=tul-perde" }
+        ]
+    },
+    {
+        "label": "Fon Perde",
+        "path": "/products?cat=fon-perde",
+        "submenu": [
+            { "sublabel": "Düz Fon Serisi", "subpath": "/products?cat=fon-perde" },
+            { "sublabel": "Kadife Fon", "subpath": "/products?cat=fon-perde" }
+        ]
+    },
+    {
+        "label": "Stor Perde",
+        "path": "/products?cat=stor-perde",
+        "submenu": [
+            { "sublabel": "Düz Stor", "subpath": "/products?cat=stor-perde" },
+            { "sublabel": "Zebra Perde", "subpath": "/products?cat=stor-perde" }
+        ]
+    },
+    {
+        "label": "Jaluzi Perde",
+        "path": "/products?cat=jaluzi-perde"
+    },
+    {
+        "label": "Rustik",
+        "path": "/products?cat=rustik"
+    },
+    {
+        "label": "Katlama Perde",
+        "path": "/products?cat=katlama-perde"
+    },
+    {
+        "label": "Plise",
+        "path": "/products?cat=plise"
+    },
+    {
+        "label": "Hakkımızda",
+        "path": "/about"
+    },
+    {
+        "label": "İletişim",
+        "path": "/contact"
+    },
+    {
+        "label": "Gizlilik Politikası",
+        "path": "/privacy-policy"
+    }
+]
